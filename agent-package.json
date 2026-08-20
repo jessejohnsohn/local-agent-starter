@@ -1,0 +1,20 @@
+{
+  "schema": "agent-package/v1",
+  "id": "github.com/jessejohnsohn/local-agent-starter",
+  "name": "Local agent starter",
+  "description": "An agent that runs on your own computer and is managed from here. Install it, run the one connect command it shows you, and every run happens on your machine.",
+  "version": "0.1.0",
+  "kind": "remote",
+  "engine": "connector",
+  "identityScope": "installation",
+  "runtime": { "type": "remote" },
+  "executor": { "address": "connector" },
+  "permissions": { "state": ["read", "write"] },
+  "configurationSchema": {
+    "type": "object",
+    "properties": {
+      "note": { "type": "string", "description": "Anything you want passed to the agent with every run." }
+    }
+  },
+  "secrets": []
+}
